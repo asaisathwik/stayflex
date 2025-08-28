@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { useUser } from "../context/UserContext";
 import HeroSection from "../components/herosection";
+import BackButton from "../components/BackButton";
 import PropertyCard from "../components/PropertyCard";
 import EditPropform from "../components/EditPropform";
 
@@ -33,6 +34,7 @@ export default function OwnerPage() {
 
   return (
     <main className="px-4 md:px-8 py-8">
+      <div className="mb-3"><BackButton /></div>
       <HeroSection user={user} />
 
       <div className="mt-8">

@@ -1,6 +1,7 @@
 import Property from "@/models/property";
 import { connectDB } from "@/lib/db";
 import PropertyCard from "@/app/components/PropertyCard";
+import BackButton from "@/app/components/BackButton";
 
 export const dynamic = "force-dynamic";
 
@@ -11,6 +12,7 @@ export default async function RenterPage() {
 
   return (
     <main className="min-h-screen bg-gradient-to-br from-gray-50 to-blue-50">
+      <div className="px-4 md:px-8 pt-4"><BackButton /></div>
       <section className="px-4 pt-16 pb-8">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
           <div>

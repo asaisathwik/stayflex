@@ -1,6 +1,7 @@
 import { connectDB } from "@/lib/db";
 import Property from "@/models/property";
 import PropertyGallery from "@/app/components/PropertyGallery";
+import BackButton from "@/app/components/BackButton";
 import { connectOwnerDB } from "@/lib/db";
 import OwnerUser from "@/models/OwnerUser";
 
@@ -30,6 +31,9 @@ export default async function PropertyDetails({ params }) {
 
   return (
     <main className="min-h-screen px-4 md:px-8 py-8 bg-gradient-to-br from-gray-50 to-blue-50">
+      <div className="mb-4">
+        <BackButton />
+      </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
         <div>
           <PropertyGallery images={images} />
